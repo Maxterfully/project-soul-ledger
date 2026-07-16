@@ -1,0 +1,16 @@
+# Godot-generated cache and imported resources
+.godot/
+*.translation
+
+# Local/exported builds
+builds/*
+!builds/.gitkeep
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor backups
+*~
+*.tmp
